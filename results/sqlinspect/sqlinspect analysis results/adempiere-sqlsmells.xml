@@ -1,0 +1,1403 @@
+<?xml version="1.0" ?>
+<Smells>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/adempiere/pipo/PackRoll.java</File>
+    <Line>91</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/adempiere/pipo/handler/DataElementHandler.java</File>
+    <Line>144</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/adempiere/process/Export.java</File>
+    <Line>172</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/adempiere/process/HouseKeeping.java</File>
+    <Line>110</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/adempiere/process/ImportPriceList.java</File>
+    <Line>290</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/acct/DocFactory.java</File>
+    <Line>164</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/acct/Doc_AllocationHdr.java</File>
+    <Line>880</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/acct/Doc_Order.java</File>
+    <Line>184</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/acct/Doc_Production.java</File>
+    <Line>103</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/acct/FactLine.java</File>
+    <Line>1192</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/acct/Matcher.java</File>
+    <Line>101</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/db/CreateAdempiere.java</File>
+    <Line>279</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/db/CreateAdempiere.java</File>
+    <Line>534</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/db/TestConnection.java</File>
+    <Line>150</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/dbPort/JdbcTest.java</File>
+    <Line>332</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/dbPort/JdbcTest.java</File>
+    <Line>430</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/dbPort/JdbcTestPG.java</File>
+    <Line>219</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/dbPort/JdbcTestPG.java</File>
+    <Line>310</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/impexp/ImpFormat.java</File>
+    <Line>339</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/impexp/ImpFormat.java</File>
+    <Line>376</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/impexp/MImpFormat.java</File>
+    <Line>80</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/GridTab.java</File>
+    <Line>858</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MAllocationHdr.java</File>
+    <Line>97</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MAllocationHdr.java</File>
+    <Line>135</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MAllocationHdr.java</File>
+    <Line>265</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MArchive.java</File>
+    <Line>94</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MBPGroup.java</File>
+    <Line>94</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MBPGroup.java</File>
+    <Line>141</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MBPartner.java</File>
+    <Line>365</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MBPartner.java</File>
+    <Line>423</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MBPartner.java</File>
+    <Line>482</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MBPartner.java</File>
+    <Line>542</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MCStage.java</File>
+    <Line>62</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MChangeLog.java</File>
+    <Line>74</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MChat.java</File>
+    <Line>74</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MChat.java</File>
+    <Line>170</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MClick.java</File>
+    <Line>60</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MClientShare.java</File>
+    <Line>257</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MCostDetail.java</File>
+    <Line>529</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MCostQueue.java</File>
+    <Line>236</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MCountry.java</File>
+    <Line>139</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MDistributionList.java</File>
+    <Line>81</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MDistributionRun.java</File>
+    <Line>87</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MDistributionRunDetail.java</File>
+    <Line>67</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MDocTypeCounter.java</File>
+    <Line>107</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MEXPFormatLine.java</File>
+    <Line>87</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MGLCategory.java</File>
+    <Line>78</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MGoal.java</File>
+    <Line>83</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MGoal.java</File>
+    <Line>162</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MGoal.java</File>
+    <Line>337</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MIMPProcessor.java</File>
+    <Line>125</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MIMPProcessor.java</File>
+    <Line>166</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MInterestArea.java</File>
+    <Line>64</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MInventoryLineMA.java</File>
+    <Line>62</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MInvoiceBatch.java</File>
+    <Line>104</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MInvoiceLine.java</File>
+    <Line>1235</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MInvoicePaySchedule.java</File>
+    <Line>76</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MIssueProject.java</File>
+    <Line>58</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MIssueSystem.java</File>
+    <Line>57</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MIssueUser.java</File>
+    <Line>58</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MJournalBatch.java</File>
+    <Line>206</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MLandedCost.java</File>
+    <Line>57</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MLandedCostAllocation.java</File>
+    <Line>69</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MLdapProcessor.java</File>
+    <Line>59</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MLdapProcessor.java</File>
+    <Line>159</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MLocation.java</File>
+    <Line>148</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MLocator.java</File>
+    <Line>67</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MLocator.java</File>
+    <Line>104</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MLocator.java</File>
+    <Line>146</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MMatchPO.java</File>
+    <Line>95</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MMatchPO.java</File>
+    <Line>150</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MMatchPO.java</File>
+    <Line>228</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MMatchPO.java</File>
+    <Line>269</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MMedia.java</File>
+    <Line>59</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MMemo.java</File>
+    <Line>145</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MMessage.java</File>
+    <Line>62</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MMovementConfirm.java</File>
+    <Line>157</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MMovementLineMA.java</File>
+    <Line>60</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MNewsChannel.java</File>
+    <Line>83</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MOrderTax.java</File>
+    <Line>86</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPInstance.java</File>
+    <Line>173</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPOSKeyLayout.java</File>
+    <Line>105</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPackageExp.java</File>
+    <Line>92</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPayment.java</File>
+    <Line>816</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPaymentProcessor.java</File>
+    <Line>102</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPaymentTerm.java</File>
+    <Line>121</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPeriod.java</File>
+    <Line>178</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPeriod.java</File>
+    <Line>338</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPeriod.java</File>
+    <Line>438</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MPrivateAccess.java</File>
+    <Line>60</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MProductionLineMA.java</File>
+    <Line>76</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRegion.java</File>
+    <Line>63</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRequestProcessor.java</File>
+    <Line>59</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRequestProcessor.java</File>
+    <Line>155</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRequestProcessor.java</File>
+    <Line>198</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRequestType.java</File>
+    <Line>259</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRfQ.java</File>
+    <Line>123</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRfQ.java</File>
+    <Line>163</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRfQLine.java</File>
+    <Line>134</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRfQLineQty.java</File>
+    <Line>136</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRfQResponse.java</File>
+    <Line>177</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRfQResponseLine.java</File>
+    <Line>136</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRfQTopic.java</File>
+    <Line>78</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRfQTopicSubscriber.java</File>
+    <Line>84</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MRoleOrgAccess.java</File>
+    <Line>92</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MSLACriteria.java</File>
+    <Line>104</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MSLAGoal.java</File>
+    <Line>110</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MSequence.java</File>
+    <Line>1045</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStatus.java</File>
+    <Line>89</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStatus.java</File>
+    <Line>131</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStatusCategory.java</File>
+    <Line>63</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStatusCategory.java</File>
+    <Line>181</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStorage.java</File>
+    <Line>76</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStorage.java</File>
+    <Line>183</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStorage.java</File>
+    <Line>224</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStorage.java</File>
+    <Line>261</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStore.java</File>
+    <Line>96</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStore.java</File>
+    <Line>125</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStore.java</File>
+    <Line>175</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MStore.java</File>
+    <Line>503</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTab.java</File>
+    <Line>145</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTimeExpense.java</File>
+    <Line>125</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTree_Node.java</File>
+    <Line>57</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTree_NodeBP.java</File>
+    <Line>57</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTree_NodeCMC.java</File>
+    <Line>59</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTree_NodeCMC.java</File>
+    <Line>104</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTree_NodeCMS.java</File>
+    <Line>59</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTree_NodeCMS.java</File>
+    <Line>103</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTree_NodeMM.java</File>
+    <Line>57</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MTree_NodePR.java</File>
+    <Line>57</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MUser.java</File>
+    <Line>115</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MUser.java</File>
+    <Line>742</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MUser.java</File>
+    <Line>822</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MUserOrgAccess.java</File>
+    <Line>71</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MUserQuery.java</File>
+    <Line>76</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MUserQuery.java</File>
+    <Line>120</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MWarehousePrice.java</File>
+    <Line>201</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/model/MWebProjectDomain.java</File>
+    <Line>82</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/print/MPrintFormat.java</File>
+    <Line>205</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/print/MPrintFormat.java</File>
+    <Line>876</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/print/MPrintTableFormat.java</File>
+    <Line>596</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/print/PrintFormatUtil.java</File>
+    <Line>76</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/print/PrintFormatUtil.java</File>
+    <Line>120</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/AllocationAuto.java</File>
+    <Line>276</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/AllocationAuto.java</File>
+    <Line>325</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/AllocationReset.java</File>
+    <Line>155</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/BOMValidate.java</File>
+    <Line>107</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/ChangeLogProcess.java</File>
+    <Line>132</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/ChangeLogProcess.java</File>
+    <Line>378</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/CostUpdate.java</File>
+    <Line>210</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/CostUpdate.java</File>
+    <Line>270</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/DocumentTypeVerify.java</File>
+    <Line>85</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/DunningRunCreate.java</File>
+    <Line>221</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/DunningRunCreate.java</File>
+    <Line>421</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/ExpenseAPInvoice.java</File>
+    <Line>111</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/ExpenseSOrder.java</File>
+    <Line>125</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/ImportAccount.java</File>
+    <Line>291</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/ImportInOutConfirm.java</File>
+    <Line>148</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/ImportInventory.java</File>
+    <Line>255</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/InventoryCountCreate.java</File>
+    <Line>222</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/InventoryCountUpdate.java</File>
+    <Line>127</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/PaySelectionCreateFrom.java</File>
+    <Line>236</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/SequenceCheck.java</File>
+    <Line>115</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/SequenceCheck.java</File>
+    <Line>220</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/StorageCleanup.java</File>
+    <Line>105</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/StorageCleanup.java</File>
+    <Line>282</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/TaxDeclarationCreate.java</File>
+    <Line>103</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/TaxDeclarationCreate.java</File>
+    <Line>168</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/process/TranslationDocSync.java</File>
+    <Line>76</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/report/MReportColumnSet.java</File>
+    <Line>83</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/report/MReportLineSet.java</File>
+    <Line>86</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/sla/DeliveryAccuracy.java</File>
+    <Line>84</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>246</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>287</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>330</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>402</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>440</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>474</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>509</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>552</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>594</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>635</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>672</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>708</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>739</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>778</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>813</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>848</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>883</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>918</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>953</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>988</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>1022</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>1067</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebInfo.java</File>
+    <Line>1103</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebUser.java</File>
+    <Line>180</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebUser.java</File>
+    <Line>292</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/util/WebUser.java</File>
+    <Line>456</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/compiere/wf/DocWorkflowManager.java</File>
+    <Line>183</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+  <Smell>
+    <Kind>IMPLICIT_COLUMNS</Kind>
+    <File>C:/Users/louis/Documents/sqlinspectWork/base_analyse/src/org/eevolution/model/MProjectProcessor.java</File>
+    <Line>96</Line>
+    <Certainty>NORMAL_CERTAINTY</Certainty>
+    <Message>Name columns explicitly.</Message>
+  </Smell>
+</Smells>
