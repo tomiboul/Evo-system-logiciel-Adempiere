@@ -1,0 +1,218 @@
+﻿colonne_a;colonne_b;type;nb_emplacements;emplacements
+ad_browse_access.ad_browse_id;asp_clientexception.ad_browse_id;sous-requete;1;org/compiere/model/MRole.java:1850
+ad_changelog.ad_table_id;ad_table.ad_table_id;egalite;1;org/compiere/process/ChangeLogProcess.java:378
+ad_client.ad_client_id;ad_org.ad_client_id;egalite;2;org/compiere/model/MRoleOrgAccess.java:241 | org/compiere/model/MUserOrgAccess.java:198
+ad_client.ad_client_id;ad_printcolor.ad_client_id;egalite;2;org/compiere/print/MPrintFormat.java:454 | org/compiere/print/MPrintFormat.java:540
+ad_client.ad_client_id;ad_printfont.ad_client_id;egalite;2;org/compiere/print/MPrintFormat.java:454 | org/compiere/print/MPrintFormat.java:540
+ad_client.ad_client_id;ad_printform.ad_client_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+ad_client.ad_client_id;ad_printformat.ad_client_id;egalite;2;org/compiere/print/MPrintFormat.java:454 | org/compiere/print/MPrintFormat.java:540
+ad_client.ad_client_id;ad_printpaper.ad_client_id;egalite;2;org/compiere/print/MPrintFormat.java:454 | org/compiere/print/MPrintFormat.java:540
+ad_client.ad_client_id;c_dunningrunentry.ad_client_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+ad_client.ad_client_id;c_invoice.ad_client_id;egalite;1;org/compiere/process/InvoicePrint.java:230
+ad_client.ad_client_id;c_payselectioncheck.ad_client_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+ad_client.ad_client_id;c_project.ad_client_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+ad_client.ad_client_id;c_rfqresponse.ad_client_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+ad_client.ad_client_id;dd_order.ad_client_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+ad_client.ad_client_id;hr_payselectioncheck.ad_client_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+ad_client.ad_client_id;pp_order.ad_client_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+ad_clientinfo.c_acctschema1_id;c_acctschema.c_acctschema_id;egalite;1;org/compiere/process/M_Product_CostingUpdate.java:258
+ad_clientinfo.c_bpartnercashtrx_id;c_bpartner.c_bpartner_id;sous-requete;1;org/compiere/model/MBPartner.java:365
+ad_column.ad_column_id;ad_field.ad_column_id;egalite;1;org/compiere/model/GridWindow.java:571
+ad_column.ad_column_id;ad_impformat_row.ad_column_id;egalite;1;org/compiere/impexp/ImpFormat.java:414
+ad_column.ad_column_id;ad_printformatitem.ad_column_id;egalite;2;org/compiere/print/DataEngine.java:312 | org/compiere/print/PrintFormatUtil.java:120
+ad_column.ad_column_id;ad_ref_table.ad_display;egalite;3;org/compiere/model/MLookupFactory.java:412 | org/compiere/model/MLookupFactory.java:584 | org/compiere/print/DataEngine.java:842
+ad_column.ad_column_id;ad_ref_table.ad_key;egalite;6;org/adempiere/util/ModelInterfaceGenerator.java:505 | org/adempiere/util/ModelInterfaceGenerator.java:707 | org/compiere/model/GridTab.java:819 | org/compiere/model/MLookupFactory.java:412 | org/compiere/model/MLookupFactory.java:584 | org/compiere/print/DataEngine.java:842
+ad_column.ad_column_id;ad_reportview_col.ad_column_id;egalite;1;org/compiere/print/DataEngine.java:312
+ad_column.ad_column_id;ad_workbench.ad_column_id;egalite;1;org/compiere/model/GridWorkbench.java:119
+ad_column.ad_column_id;i_elementvalue.ad_column_id;egalite;1;org/compiere/process/ImportAccount.java:657
+ad_column.ad_element_id;ad_element.ad_element_id;egalite;1;org/compiere/print/MPrintFormatItem.java:496
+ad_column.ad_element_id;ad_element_trl.ad_element_id;egalite;1;org/compiere/print/MPrintFormatItem.java:496
+ad_column.ad_reference_id;ad_reference.ad_reference_id;egalite;1;org/compiere/process/GardenWorldCleanup.java:611
+ad_column.ad_reference_value_id;ad_ref_table.ad_reference_id;egalite;1;org/compiere/model/GridTab.java:819
+ad_column.ad_table_id;ad_printformat.ad_table_id;egalite;1;org/compiere/print/PrintFormatUtil.java:120
+ad_column.ad_table_id;ad_ref_table.ad_table_id;egalite;1;org/adempiere/util/ModelInterfaceGenerator.java:707
+ad_column.ad_table_id;ad_table.ad_table_id;egalite;16;org/compiere/acct/Doc.java:2465 | org/compiere/impexp/ImpFormat.java:192 | org/compiere/model/GridField.java:1978 | org/compiere/model/GridTab.java:858 | org/compiere/model/MChangeLog.java:74 | org/compiere/model/MClientShare.java:257 | org/compiere/model/MColumnAccess.java:134 | org/compiere/model/MLanguage.java:408 | org/compiere/model/MLookupFactory.java:709 | org/compiere/model/MLookupFactory.java:882 | org/compiere/model/MLookupInfo.java:97 | org/compiere/model/MRole.java:854 | org/compiere/model/PO.java:3521 | org/compiere/process/ChangeLogProcess.java:378 | org/compiere/process/GardenWorldCleanup.java:611 | org/compiere/process/ImportAccount.java:657
+ad_column.ad_table_id;ad_table.ad_table_id;sous-requete;2;org/adempiere/model/GenericZoomProvider.java:105 | org/compiere/model/MSequence.java:942
+ad_column.ad_val_rule_id;ad_val_rule.ad_val_rule_id;egalite;1;org/compiere/model/MLookupFactory.java:107
+ad_desktop.ad_desktop_id;ad_desktop_trl.ad_desktop_id;egalite;1;org/compiere/model/MDesktop.java:92
+ad_document_action_access.ad_ref_list_id;ad_ref_list.ad_ref_list_id;egalite;1;org/compiere/model/MRole.java:2779
+ad_field.ad_column_id;ad_printformatitem.ad_column_id;egalite;1;org/compiere/print/MPrintFormat.java:205
+ad_field.ad_tab_id;ad_tab.ad_tab_id;egalite;1;org/compiere/model/GridWindow.java:571
+ad_form_access.ad_form_id;asp_clientexception.ad_form_id;sous-requete;1;org/compiere/model/MRole.java:1761
+ad_menu.ad_menu_id;ad_tree_favorite_node.ad_menu_id;egalite;1;org/compiere/model/MTreeFavorite.java:76
+ad_menu_trl.ad_menu_id;ad_tree_favorite_node.ad_menu_id;egalite;1;org/compiere/model/MTreeFavorite.java:76
+ad_message.ad_message_id;ad_message_trl.ad_message_id;egalite;1;org/compiere/util/Msg.java:133
+ad_orginfo.c_location_id;c_location.c_location_id;sous-requete;1;org/adempiere/excel/SmjReportLogic.java:327
+ad_pinstance.ad_pinstance_id;ad_pinstance_para.ad_pinstance_id;egalite;2;org/compiere/model/MQuery.java:125 | org/compiere/process/ProcessInfoUtil.java:215
+ad_pinstance.ad_process_id;ad_process.ad_process_id;egalite;2;org/compiere/print/ReportEngine.java:794 | org/compiere/print/ReportEngine.java:834
+ad_pinstance.ad_process_id;ad_process_para.ad_process_id;egalite;1;org/compiere/model/MQuery.java:125
+ad_pinstance_para.parametername;ad_process_para.columnname;egalite;1;org/compiere/model/MQuery.java:125
+ad_printform.ad_client_id;c_invoice.ad_client_id;egalite;1;org/compiere/process/InvoicePrint.java:230
+ad_printformat.ad_printformat_id;ad_printformatitem.ad_printformat_id;egalite;2;org/compiere/print/DataEngine.java:312 | org/compiere/print/PrintFormatUtil.java:120
+ad_printformat.ad_printformat_id;ad_process.ad_printformat_id;egalite;1;org/compiere/print/ReportEngine.java:834
+ad_printformat.ad_reportview_id;ad_process.ad_reportview_id;egalite;1;org/compiere/print/ReportEngine.java:794
+ad_printformat.ad_reportview_id;ad_reportview.ad_reportview_id;egalite;1;org/compiere/print/MPrintFormat.java:540
+ad_printformat.ad_reportview_id;ad_reportview_col.ad_reportview_id;egalite;1;org/compiere/print/DataEngine.java:312
+ad_printformat.ad_table_id;ad_table.ad_table_id;egalite;2;org/compiere/print/MPrintFormat.java:454 | org/compiere/print/ReportEngine.java:834
+ad_process.ad_reportview_id;ad_reportview.ad_reportview_id;egalite;1;org/compiere/print/ReportEngine.java:794
+ad_process_access.ad_process_id;asp_clientexception.ad_process_id;sous-requete;1;org/compiere/model/MRole.java:1608
+ad_process_para.ad_process_para_id;ad_process_para_trl.ad_process_para_id;egalite;1;org/compiere/model/MQuery.java:125
+ad_ref_list.ad_ref_list_id;ad_ref_list_trl.ad_ref_list_id;egalite;3;org/compiere/model/MClient.java:332 | org/compiere/model/MSetup.java:545 | org/compiere/process/DocumentEngine.java:1323
+ad_ref_list.value;c_doctype.docbasetype;egalite;1;org/compiere/process/DocumentTypeVerify.java:85
+ad_ref_table.ad_reference_id;ad_reference.ad_reference_id;egalite;1;org/adempiere/model/MRelationType.java:145
+ad_ref_table.ad_table_id;ad_table.ad_table_id;egalite;4;org/adempiere/util/ModelInterfaceGenerator.java:707 | org/compiere/model/MLookupFactory.java:412 | org/compiere/model/MLookupFactory.java:584 | org/compiere/print/DataEngine.java:842
+ad_reference.ad_reference_id;ad_relationtype.ad_reference_source_id;egalite;1;org/adempiere/model/MRelationType.java:145
+ad_reference.ad_reference_id;ad_relationtype.ad_reference_target_id;egalite;1;org/adempiere/model/MRelationType.java:145
+ad_replicationtable.ad_table_id;ad_table.ad_table_id;egalite;1;org/compiere/process/ReplicationLocal.java:564
+ad_reportview.ad_table_id;ad_table.ad_table_id;egalite;3;org/compiere/print/DataEngine.java:190 | org/compiere/print/MPrintFormat.java:540 | org/compiere/print/ReportEngine.java:794
+ad_role.ad_role_id;ad_role_orgaccess.ad_role_id;egalite;1;org/compiere/model/MUser.java:742
+ad_role.ad_role_id;ad_user_roles.ad_role_id;egalite;1;org/compiere/model/MUser.java:742
+ad_sequence.ad_sequence_id;ad_sequence_no.ad_sequence_id;egalite;2;org/compiere/model/MSequence.java:523 | org/compiere/model/MSequence.java:809
+ad_sequence.ad_sequence_id;c_doctype.docnosequence_id;egalite;4;org/compiere/model/CalloutInOut.java:180 | org/compiere/model/CalloutInvoice.java:78 | org/compiere/model/CalloutOrder.java:105 | org/compiere/model/CalloutOrder.java:115
+ad_tab.ad_table_id;ad_table.ad_table_id;egalite;2;org/adempiere/model/GenericZoomProvider.java:105 | org/compiere/model/GridWindow.java:571
+ad_tab.ad_window_id;ad_window.ad_window_id;egalite;2;org/adempiere/model/GenericZoomProvider.java:105 | org/compiere/model/GridWindow.java:571
+ad_tab.ad_window_id;ad_window_trl.ad_window_id;egalite;1;org/adempiere/model/GenericZoomProvider.java:105
+ad_table.ad_window_id;ad_window.ad_window_id;egalite;1;org/adempiere/model/GenericZoomProvider.java:105
+ad_table.ad_window_id;ad_window_trl.ad_window_id;egalite;1;org/adempiere/model/GenericZoomProvider.java:105
+ad_table.po_window_id;ad_window.ad_window_id;egalite;1;org/adempiere/model/GenericZoomProvider.java:105
+ad_table.po_window_id;ad_window_trl.ad_window_id;egalite;1;org/adempiere/model/GenericZoomProvider.java:105
+ad_task_access.ad_task_id;asp_clientexception.ad_task_id;sous-requete;1;org/compiere/model/MRole.java:1684
+ad_tree.ad_tree_id;ad_treenode.ad_tree_id;egalite;1;org/compiere/model/MCommissionRun.java:1216
+ad_user.ad_user_id;ad_user_roles.ad_user_id;egalite;2;org/compiere/model/MRequest.java:1133 | org/compiere/model/MUser.java:115
+ad_user.ad_user_id;ad_userbpaccess.ad_user_id;egalite;1;org/compiere/util/WebInfo.java:402
+ad_user.ad_user_id;c_invoice.ad_user_id;egalite;1;org/compiere/process/InvoicePrint.java:230
+ad_user.ad_user_id;pp_order.planner_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+ad_user.ad_user_id;r_contactinterest.ad_user_id;egalite;1;org/compiere/process/SendMailText.java:173
+ad_user.ad_user_id;r_request.salesrep_id;sous-requete;2;org/compiere/util/WebInfo.java:402 | org/compiere/util/WebInfo.java:440
+ad_user.ad_user_id;rv_requestupdates_only.ad_user_id;egalite;1;org/compiere/model/MRequest.java:1133
+ad_user.c_bpartner_id;c_bpartner.c_bpartner_id;egalite;8;org/compiere/model/CalloutInOut.java:275 | org/compiere/model/CalloutInvoice.java:161 | org/compiere/model/CalloutInvoiceBatch.java:102 | org/compiere/model/CalloutOrder.java:305 | org/compiere/model/CalloutOrder.java:508 | org/compiere/print/ReportEngine.java:1148 | org/compiere/process/SendMailText.java:223 | org/compiere/util/GenericPaymentExport.java:203
+ad_user.c_bpartner_id;r_request.c_bpartner_id;egalite;1;org/compiere/util/WebInfo.java:402
+ad_user_roles.ad_role_id;pa_goal.ad_role_id;egalite;1;org/compiere/model/MGoal.java:83
+ad_userbpaccess.r_requesttype_id;r_request.r_requesttype_id;egalite;1;org/compiere/util/WebInfo.java:402
+ad_window_access.ad_window_id;asp_clientexception.ad_window_id;sous-requete;1;org/compiere/model/MRole.java:1509
+ad_workbench.ad_workbench_id;ad_workbench_trl.ad_workbench_id;egalite;1;org/compiere/model/GridWorkbench.java:119
+ad_workflow_access.ad_workflow_id;asp_clientexception.ad_workflow_id;sous-requete;1;org/compiere/model/MRole.java:1936
+asp_browse.asp_level_id;asp_level.asp_level_id;egalite;1;org/compiere/model/MRole.java:1850
+asp_clientlevel.asp_level_id;asp_level.asp_level_id;egalite;6;org/compiere/model/MRole.java:1509 | org/compiere/model/MRole.java:1608 | org/compiere/model/MRole.java:1684 | org/compiere/model/MRole.java:1761 | org/compiere/model/MRole.java:1850 | org/compiere/model/MRole.java:1936
+asp_form.asp_level_id;asp_level.asp_level_id;egalite;1;org/compiere/model/MRole.java:1761
+asp_level.asp_level_id;asp_process.asp_level_id;egalite;1;org/compiere/model/MRole.java:1608
+asp_level.asp_level_id;asp_task.asp_level_id;egalite;1;org/compiere/model/MRole.java:1684
+asp_level.asp_level_id;asp_window.asp_level_id;egalite;1;org/compiere/model/MRole.java:1509
+asp_level.asp_level_id;asp_workflow.asp_level_id;egalite;1;org/compiere/model/MRole.java:1936
+c_acctschema.c_currency_id;c_currency.c_currency_id;sous-requete;1;org/adempiere/excel/SmjReportLogic.java:264
+c_allocationhdr.c_allocationhdr_id;c_allocationline.c_allocationhdr_id;egalite;5;org/compiere/model/MAllocationHdr.java:135 | org/compiere/model/MAllocationHdr.java:97 | org/compiere/model/MInvoice.java:1112 | org/compiere/model/MPayment.java:738 | org/compiere/process/AllocationReset.java:155
+c_allocationline.c_bpartner_id;c_bpartner.c_bpartner_id;egalite;1;org/compiere/process/AllocationReset.java:155
+c_allocationline.c_invoice_id;c_invoice.c_invoice_id;egalite;1;org/compiere/model/MInvoice.java:1112
+c_allocationline.c_payment_id;c_payment.c_payment_id;egalite;1;org/compiere/model/MPayment.java:738
+c_bank.c_bank_id;c_bankaccount.c_bank_id;egalite;1;org/compiere/model/MPayment.java:464
+c_bankaccountdoc.c_bankaccount_id;c_payselection.c_bankaccount_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bankaccountdoc.c_bankaccount_id;hr_payselection.c_bankaccount_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bankaccountdoc.paymentrule;c_payselectioncheck.paymentrule;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bankaccountdoc.paymentrule;hr_payselectioncheck.paymentrule;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bp_group.c_bp_group_id;c_bpartner.c_bp_group_id;egalite;7;org/compiere/model/CalloutInvoice.java:161 | org/compiere/model/CalloutInvoiceBatch.java:102 | org/compiere/model/CalloutOrder.java:305 | org/compiere/model/MBPGroup.java:141 | org/compiere/model/MProductPricing.java:705 | org/compiere/process/DunningRunCreate.java:221 | org/compiere/process/DunningRunCreate.java:421
+c_bp_group_acct.c_bp_group_id;c_bpartner.c_bp_group_id;egalite;2;org/compiere/acct/Doc.java:1574 | org/compiere/acct/FactLine.java:1107
+c_bp_group_acct.unearnedrevenue_acct;c_validcombination.c_validcombination_id;egalite;1;org/compiere/acct/FactLine.java:1107
+c_bpartner.c_bpartner_id;c_bpartner_location.c_bpartner_id;egalite;7;org/compiere/model/CalloutInOut.java:275 | org/compiere/model/CalloutInvoice.java:161 | org/compiere/model/CalloutInvoiceBatch.java:102 | org/compiere/model/CalloutOrder.java:305 | org/compiere/model/CalloutOrder.java:508 | org/compiere/model/CalloutRequisition.java:74 | org/compiere/util/GenericPaymentExport.java:203
+c_bpartner.c_bpartner_id;c_dunningrunentry.c_bpartner_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bpartner.c_bpartner_id;c_invoice.c_bpartner_id;egalite;2;org/compiere/process/InvoicePrint.java:230 | org/compiere/util/WebInfo.java:778
+c_bpartner.c_bpartner_id;c_invoice_v.c_bpartner_id;egalite;4;org/compiere/model/MBPartner.java:740 | org/compiere/model/MBPartner.java:782 | org/compiere/process/DunningRunCreate.java:221 | org/compiere/process/PaySelectionCreateFrom.java:236
+c_bpartner.c_bpartner_id;c_payment_v.c_bpartner_id;egalite;2;org/compiere/model/MBPartner.java:740 | org/compiere/process/DunningRunCreate.java:421
+c_bpartner.c_bpartner_id;c_payselectioncheck.c_bpartner_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bpartner.c_bpartner_id;c_project.c_bpartner_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bpartner.c_bpartner_id;c_rfqresponse.c_bpartner_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bpartner.c_bpartner_id;dd_order.c_bpartner_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bpartner.c_bpartner_id;hr_payselectioncheck.c_bpartner_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_bpartner_location.c_location_id;c_location.c_location_id;egalite;1;org/compiere/util/GenericPaymentExport.java:203
+c_bpartner_location.c_location_id;c_location.c_location_id;sous-requete;1;org/compiere/model/MLocation.java:148
+c_bpartner_location.c_salesregion_id;c_salesregion.c_salesregion_id;egalite;1;org/compiere/model/CalloutOrder.java:305
+c_charge.c_charge_id;c_invoiceline.c_charge_id;egalite;1;org/compiere/model/MInvoiceLine.java:729
+c_commission.c_commission_id;c_commissionrun.c_commission_id;egalite;1;org/compiere/util/WebInfo.java:813
+c_commissionamt.c_commissionamt_id;c_commissiondetail.c_commissionamt_id;egalite;1;org/compiere/model/MCommissionDetail.java:254
+c_commissionamt.c_commissionrun_id;c_commissionrun.c_commissionrun_id;egalite;1;org/compiere/model/MCommissionDetail.java:254
+c_country.c_country_id;c_location.c_country_id;egalite;1;org/compiere/util/GenericPaymentExport.java:203
+c_currency.c_currency_id;m_pricelist.c_currency_id;egalite;1;org/compiere/model/CalloutOrder.java:669
+c_doctype.ad_client_id;c_period.ad_client_id;egalite;1;org/compiere/process/DocumentTypeVerify.java:168
+c_doctype.c_doctype_id;c_invoice.c_doctype_id;egalite;1;org/compiere/process/InvoicePrint.java:230
+c_doctype.c_doctype_id;c_order.c_doctype_id;egalite;1;org/compiere/print/ReportEngine.java:1251
+c_doctype.c_doctype_id;c_order.c_doctypetarget_id;egalite;1;org/compiere/print/ReportEngine.java:1267
+c_doctype.c_doctype_id;c_payment.c_doctype_id;egalite;1;org/compiere/acct/Doc_AllocationHdr.java:654
+c_doctype.c_doctype_id;m_inout.c_doctype_id;egalite;1;org/compiere/print/ReportEngine.java:1351
+c_doctype.docbasetype;c_periodcontrol.docbasetype;egalite;1;org/compiere/process/DocumentTypeVerify.java:168
+c_dunninglevel.c_dunninglevel_id;c_dunningrunentry.c_dunninglevel_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_dunningrun.c_dunningrun_id;c_dunningrunentry.c_dunningrun_id;egalite;2;org/compiere/print/ReportEngine.java:1148 | org/compiere/process/DunningRunCreate.java:316
+c_dunningrunentry.c_bpartner_id;c_payment_v.c_bpartner_id;sous-requete;1;org/compiere/process/DunningRunCreate.java:421
+c_dunningrunentry.c_dunningrunentry_id;c_dunningrunline.c_dunningrunentry_id;egalite;1;org/compiere/process/DunningRunCreate.java:316
+c_element.c_element_id;i_elementvalue.c_element_id;egalite;1;org/compiere/process/ImportAccount.java:395
+c_invoice.c_invoice_id;c_invoiceline.c_invoice_id;egalite;7;org/compiere/model/MCommissionRun.java:472 | org/compiere/model/MCost.java:1254 | org/compiere/model/MCost.java:1442 | org/compiere/model/MCost.java:1580 | org/compiere/model/MCost.java:867 | org/compiere/model/MInvoiceTax.java:199 | org/compiere/util/WebInfo.java:778
+c_invoice.c_invoice_id;c_taxdeclarationline.c_invoice_id;egalite;1;org/compiere/process/TaxDeclarationCreate.java:103
+c_invoice_v.c_invoice_id;c_invoiceline.c_invoice_id;egalite;1;org/compiere/process/PaySelectionCreateFrom.java:236
+c_invoice_v.c_invoice_id;c_payselectionline.c_invoice_id;egalite;1;org/compiere/process/PaySelectionCreateFrom.java:236
+c_invoice_v.c_invoicepayschedule_id;c_invoicepayschedule.c_invoicepayschedule_id;egalite;2;org/compiere/process/DunningRunCreate.java:221 | org/compiere/process/PaySelectionCreateFrom.java:236
+c_invoiceline.c_invoiceline_id;m_matchinv.c_invoiceline_id;egalite;4;org/compiere/model/MCost.java:1254 | org/compiere/model/MCost.java:1442 | org/compiere/model/MCost.java:1580 | org/compiere/process/PaySelectionCreateFrom.java:236
+c_invoiceline.c_invoiceline_id;m_matchpo.c_invoiceline_id;egalite;2;org/compiere/model/MMatchPO.java:228 | org/compiere/process/PaySelectionCreateFrom.java:236
+c_invoiceline.c_orderline_id;m_inoutline.c_orderline_id;egalite;1;org/compiere/model/MCommissionRun.java:472
+c_invoiceline.m_product_id;m_product.m_product_id;egalite;2;org/compiere/model/MInvoiceLine.java:729 | org/compiere/util/WebInfo.java:778
+c_invoicetax.c_tax_id;c_tax.c_tax_id;egalite;1;org/compiere/acct/Doc_Invoice.java:114
+c_location.c_region_id;c_region.c_region_id;egalite;1;org/compiere/util/GenericPaymentExport.java:203
+c_order.c_order_id;c_orderline.c_order_id;egalite;7;org/compiere/acct/Doc_Order.java:184 | org/compiere/acct/Doc_ProjectIssue.java:205 | org/compiere/model/MBPartner.java:193 | org/compiere/model/MCost.java:1348 | org/compiere/model/MCost.java:934 | org/compiere/model/MCost.java:986 | org/compiere/model/MOrderLine.java:98
+c_order.c_order_id;m_inout.c_order_id;egalite;1;org/compiere/sla/DeliveryAccuracy.java:84
+c_orderline.c_orderline_id;m_inoutline.c_orderline_id;egalite;1;org/compiere/acct/Doc_ProjectIssue.java:205
+c_orderline.c_orderline_id;m_matchpo.c_orderline_id;egalite;1;org/compiere/model/MCost.java:1348
+c_orderline.c_orderline_id;m_requisitionline.c_orderline_id;egalite;1;org/compiere/acct/Doc_Order.java:184
+c_orderline.m_product_id;m_promotiongroupline.m_product_id;egalite;1;org/adempiere/model/PromotionRule.java:465
+c_ordertax.c_tax_id;c_tax.c_tax_id;egalite;1;org/compiere/acct/Doc_Order.java:251
+c_payment.c_payment_id;c_payselectioncheck.c_payment_id;egalite;1;org/compiere/process/PaySelectionCreateFrom.java:236
+c_payselection.c_payselection_id;c_payselectioncheck.c_payselection_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_payselectioncheck.c_payselectioncheck_id;c_payselectionline.c_payselectioncheck_id;egalite;2;org/compiere/model/MPayment.java:2011 | org/compiere/process/PaySelectionCreateFrom.java:236
+c_period.c_period_id;c_periodcontrol.c_period_id;egalite;2;org/compiere/process/AllocationReset.java:155 | org/compiere/process/DocumentTypeVerify.java:168
+c_period.c_year_id;c_year.c_year_id;egalite;1;org/compiere/model/MPeriod.java:338
+c_period.c_year_id;c_year.c_year_id;sous-requete;1;org/compiere/model/MPeriod.java:178
+c_rfq.c_rfq_id;c_rfqresponse.c_rfq_id;egalite;2;org/compiere/print/ReportEngine.java:1148 | org/compiere/util/WebInfo.java:1067
+c_rfq.c_rfq_topic_id;c_rfq_topic.c_rfq_topic_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+c_uom.c_uom_id;c_uom_conversion.c_uom_to_id;egalite;1;org/compiere/model/MUOMConversion.java:421
+dd_order.dd_order_id;dd_orderline.dd_order_id;egalite;1;org/compiere/process/DistributionRun.java:670
+dd_orderline.m_locator_id;m_locator.m_locator_id;egalite;1;org/compiere/process/DistributionRun.java:670
+hr_payselection.hr_payselection_id;hr_payselectioncheck.hr_payselection_id;egalite;1;org/compiere/print/ReportEngine.java:1148
+m_attribute.m_attribute_id;m_attributeuse.m_attribute_id;egalite;1;org/compiere/model/MAttributeSet.java:191
+m_attributeset.m_attributeset_id;m_attributesetinstance.m_attributeset_id;egalite;1;org/compiere/process/StorageCleanup.java:282
+m_attributeset.m_attributeset_id;m_product.m_attributeset_id;egalite;1;org/compiere/model/MStorage.java:598
+m_attributesetinstance.m_attributesetinstance_id;m_storage.m_attributesetinstance_id;egalite;2;org/compiere/model/MStorage.java:401 | org/compiere/process/StorageCleanup.java:282
+m_cost.m_costelement_id;m_costelement.m_costelement_id;egalite;2;org/compiere/model/MCost.java:326 | org/compiere/model/MCost.java:553
+m_cost.m_product_id;m_product.m_product_id;egalite;2;org/compiere/process/CostUpdate.java:210 | org/compiere/process/CostUpdate.java:270
+m_inout.m_inout_id;m_inoutline.m_inout_id;egalite;1;org/compiere/model/MCommissionRun.java:472
+m_inout.m_inout_id;pa_sla_measure.record_id;egalite;1;org/compiere/sla/DeliveryAccuracy.java:84
+m_inoutline.m_inoutline_id;m_matchpo.m_inoutline_id;egalite;1;org/compiere/model/MMatchPO.java:150
+m_inoutline.m_inoutline_id;m_rmaline.m_inoutline_id;egalite;1;org/compiere/model/MCommissionRun.java:472
+m_inoutline.m_rmaline_id;m_rmaline.m_rmaline_id;egalite;1;org/compiere/model/MCommissionRun.java:472
+m_inventoryline.m_locator_id;m_storage.m_locator_id;egalite;1;org/compiere/process/InventoryCountCreate.java:222
+m_inventoryline.m_product_id;m_storage.m_product_id;egalite;1;org/compiere/process/InventoryCountCreate.java:222
+m_locator.m_locator_id;m_storage.m_locator_id;egalite;5;org/compiere/model/MStorage.java:401 | org/compiere/model/MStorage.java:598 | org/compiere/process/InventoryCountCreate.java:222 | org/compiere/process/StorageCleanup.java:105 | org/compiere/process/StorageCleanup.java:282
+m_locator.m_warehouse_id;m_warehouse.m_warehouse_id;egalite;2;org/compiere/acct/FactLine.java:552 | org/compiere/model/CalloutInOut.java:350
+m_matchinv.c_invoiceline_id;m_matchpo.c_invoiceline_id;egalite;1;org/compiere/acct/Matcher.java:101
+m_matchinv.m_inoutline_id;m_matchpo.m_inoutline_id;egalite;1;org/compiere/acct/Matcher.java:101
+m_matchinv.m_inoutline_id;m_transaction.m_inoutline_id;egalite;3;org/compiere/model/MCost.java:1254 | org/compiere/model/MCost.java:1442 | org/compiere/model/MCost.java:1580
+m_matchpo.m_inoutline_id;m_transaction.m_inoutline_id;egalite;1;org/compiere/model/MCost.java:1348
+m_pricelist.m_pricelist_id;m_pricelist_version.m_pricelist_id;egalite;11;org/compiere/acct/ProductInfo.java:322 | org/compiere/model/CalloutOrder.java:669 | org/compiere/model/CalloutTimeExpense.java:130 | org/compiere/model/CalloutTimeExpense.java:85 | org/compiere/model/MProductPricing.java:187 | org/compiere/model/MProductPricing.java:265 | org/compiere/model/MProductPricing.java:346 | org/compiere/model/MProductPricing.java:433 | org/compiere/model/MProductPricing.java:520 | org/compiere/model/MProductPricing.java:610 | org/compiere/model/ProductCost.java:583
+m_pricelist_version.m_pricelist_version_base_id;m_productprice.m_pricelist_version_id;egalite;1;org/compiere/model/MProductPricing.java:346
+m_pricelist_version.m_pricelist_version_base_id;m_productpricevendorbreak.m_pricelist_version_id;egalite;1;org/compiere/model/MProductPricing.java:610
+m_pricelist_version.m_pricelist_version_id;m_productprice.m_pricelist_version_id;egalite;7;org/compiere/acct/ProductInfo.java:322 | org/compiere/model/CalloutTimeExpense.java:130 | org/compiere/model/CalloutTimeExpense.java:85 | org/compiere/model/MProductPricing.java:187 | org/compiere/model/MProductPricing.java:265 | org/compiere/model/MProductPricing.java:346 | org/compiere/model/ProductCost.java:583
+m_pricelist_version.m_pricelist_version_id;m_productpricevendorbreak.m_pricelist_version_id;egalite;3;org/compiere/model/MProductPricing.java:433 | org/compiere/model/MProductPricing.java:520 | org/compiere/model/MProductPricing.java:610
+m_product.m_product_category_id;m_product_category.m_product_category_id;egalite;1;org/compiere/acct/ProductInfo.java:99
+m_product.m_product_id;m_product_po.m_product_id;egalite;1;org/compiere/process/InventoryCountCreate.java:222
+m_product.m_product_id;m_productprice.m_product_id;egalite;5;org/compiere/model/CalloutTimeExpense.java:130 | org/compiere/model/CalloutTimeExpense.java:85 | org/compiere/model/MProductPricing.java:187 | org/compiere/model/MProductPricing.java:265 | org/compiere/model/MProductPricing.java:346
+m_product.m_product_id;m_productpricevendorbreak.m_product_id;egalite;3;org/compiere/model/MProductPricing.java:433 | org/compiere/model/MProductPricing.java:520 | org/compiere/model/MProductPricing.java:610
+m_product.m_product_id;m_storage.m_product_id;egalite;2;org/compiere/model/MStorage.java:598 | org/compiere/process/InventoryCountCreate.java:222
+m_product.s_resource_id;s_resourceassignment.s_resource_id;egalite;1;org/compiere/model/CalloutAssignment.java:73
+m_product_category.m_product_category_id;m_product_category_acct.m_product_category_id;egalite;2;org/compiere/model/ProductCost.java:308 | org/compiere/model/ProductCost.java:358
+m_promotion.m_promotion_id;m_promotionprecondition.m_promotion_id;egalite;1;org/adempiere/model/PromotionRule.java:413
+m_promotiongroup.m_promotiongroup_id;m_promotiongroupline.m_promotiongroup_id;egalite;1;org/adempiere/model/PromotionRule.java:465
+m_promotiongroup.m_promotiongroup_id;m_promotionline.m_promotiongroup_id;egalite;1;org/adempiere/model/PromotionRule.java:465
+m_rma.m_rma_id;m_rmaline.m_rma_id;egalite;1;org/compiere/model/MCommissionRun.java:472
+m_rma.m_rma_id;t_selection.t_selection_id;egalite;2;org/adempiere/process/InOutGenerateRMA.java:105 | org/adempiere/process/InvoiceGenerateRMA.java:100
+pg_class.relfilenode;pg_locks.relation;egalite;3;org/compiere/db/DB_MariaDB.java:758 | org/compiere/db/DB_MySQL.java:793 | org/compiere/db/DB_PostgreSQL.java:837
+pp_product_bom.pp_product_bom_id;pp_product_bomline.pp_product_bom_id;egalite;2;org/compiere/process/BOMFlagValidate.java:100 | org/compiere/process/BOMFlagValidate.java:56
+r_request.r_requesttype_id;r_requesttype.r_requesttype_id;egalite;1;org/compiere/model/MRequestType.java:166
+r_request.r_status_id;r_status.r_status_id;egalite;1;org/compiere/model/MRequestType.java:166
+r_request.r_status_id;r_status.r_status_id;sous-requete;1;org/compiere/util/WebInfo.java:402
+r_requesttype.r_statuscategory_id;r_status.r_statuscategory_id;egalite;1;org/compiere/model/MStatus.java:89
+s_timeexpense.s_timeexpense_id;s_timeexpenseline.s_timeexpense_id;egalite;2;org/compiere/process/ExpenseAPInvoice.java:111 | org/compiere/process/ExpenseSOrder.java:125
